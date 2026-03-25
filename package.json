@@ -1,0 +1,17 @@
+{
+  "name": "api-publicacoes",
+  "version": "1.0.0",
+  "description": "API de Publicações - Suporte para desafios técnicos em múltiplas linguagens",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["api", "nodejs", "publicacoes", "crud"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  }
+} 
